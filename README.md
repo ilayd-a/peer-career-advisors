@@ -1,11 +1,11 @@
 # Peer Career Advisors (Vite + React + TypeScript + Tailwind)
 
-A production-ready starter you can run locally and deploy to Netlify/Vercel/Render. Includes:
+Includes:
 - Vite + React 18 + TypeScript
 - TailwindCSS 3
 - React Router (Home, Advisors, Pricing, FAQ, Join)
 - "Get matched" waitlist form (currently stores to localStorage; swap in your backend or Airtable/Forms)
-- F‑1 safety copy (paid sessions are handled by U.S. team; you do not deliver paid advising)
+
 
 ## Quickstart
 
