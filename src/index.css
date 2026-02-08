@@ -1,11 +1,48 @@
+@font-face {
+  font-family: 'Geist Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('https://cdn.jsdelivr.net/fontsource/fonts/geist:vf@latest/latin-wght-normal.woff2') format('woff2-variations');
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --radius: 1rem;
+  --radius: 0.75rem;
+  --bg-app: #09090b;
+  --primary: #22d3ee;
+  --secondary: #a855f7;
+  --alert: #f43f5e;
 }
 
 .container {
   @apply mx-auto max-w-7xl px-4;
+}
+
+/* Cards: 1px border white/10, subtle bg-white/5, backdrop-blur, rounded-xl */
+.dark-card {
+  @apply rounded-xl border border-white/10 bg-white/5 backdrop-blur;
+}
+
+/* Border Beam: subtle light traveling around the card border every 5s */
+.border-beam {
+  @apply relative overflow-hidden rounded-xl;
+}
+.border-beam__gradient {
+  @apply absolute inset-0 rounded-xl animate-border-beam;
+  /* Beam: ~40deg arc of brighter white; rest is subtle border */
+  background: conic-gradient(
+    from 0deg,
+    rgba(255, 255, 255, 0.07) 0deg 310deg,
+    rgba(255, 255, 255, 0.2) 325deg,
+    rgba(255, 255, 255, 0.4) 340deg,
+    rgba(255, 255, 255, 0.2) 355deg,
+    rgba(255, 255, 255, 0.07) 370deg 360deg
+  );
+}
+.border-beam__inner {
+  @apply relative z-10 m-[1px] rounded-[calc(0.75rem-1px)] bg-white/5 backdrop-blur;
 }

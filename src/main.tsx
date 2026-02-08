@@ -4,7 +4,10 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './index.css'
 import App from './App'
 import Home from './pages/Home'
-import Advisors from './pages/Advisors'
+import Ontology from './pages/Ontology'
+import Network from './pages/Network'
+import Resumes from './pages/Resumes'
+import Mentors from './pages/Mentors'
 import Pricing from './pages/Pricing'
 import FAQ from './pages/FAQ'
 import Join from './pages/Join'
@@ -14,7 +17,10 @@ const router = createBrowserRouter([
     element: <App />,
     children: [
       { path: '/', element: <Home /> },
-      { path: '/advisors', element: <Advisors /> },
+      { path: '/ontology', element: <Ontology /> },
+      { path: '/network', element: <Network /> },
+      { path: '/resumes', element: <Resumes /> },
+      { path: '/mentors', element: <Mentors /> },
       { path: '/pricing', element: <Pricing /> },
       { path: '/faq', element: <FAQ /> },
       { path: '/join', element: <Join /> },
